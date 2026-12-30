@@ -7,3 +7,6 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Output of examples/plot_txy.py
+/txy_isobutane_butane.png

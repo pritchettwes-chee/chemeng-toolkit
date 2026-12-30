@@ -1,5 +1,7 @@
 # chemeng-toolkit
 
+[![Tests](https://github.com/pritchettwes-chee/chemeng-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/pritchettwes-chee/chemeng-toolkit/actions/workflows/tests.yml)
+
 A Python library for chemical engineering property calculations. Look up vapor
 pressures, boiling points and heat capacities for common compounds, then use
 them in phase equilibrium and ideal gas problems.
@@ -47,8 +49,8 @@ print(f"{P:.3f} {unit}")  # 0.331 bar
 T, unit = get_antoine("Acetone", P=1.01325)
 print(f"{T:.1f} {unit}")  # 329.4 K
 
-# Heat capacity of ethanol at 298.15 K, in J/(mol K)
-print(f"{get_cp('Ethanol', T=298.15):.1f}")  # 69.2
+# Heat capacity of ammonia gas at 500 K, in J/(mol K)
+print(f"{get_cp('Ammonia', T=500):.1f}")  # 42.0
 
 # Partial pressure of butane over a liquid that is 40 mol% butane at 300 K
 P, unit = get_raoults("Butane", T=300, x=0.4)
