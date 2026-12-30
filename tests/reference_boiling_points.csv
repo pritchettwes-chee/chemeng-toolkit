@@ -1,0 +1,23 @@
+Component,Tb,tolerance,Source
+Ethanol,351.5,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4
+Hexane,341.9,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C110543&Mask=4
+Acetaldehyde,294.0,0.8,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75070&Mask=4
+Acetic Acid,391.2,0.6,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64197&Mask=4
+Acetic Anhydride,412,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4
+Acetone,329.3,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C67641&Mask=4
+Acetylene,189.0,1.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=4
+2-Propenoic Acid,414.8,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C79107&Mask=4
+Aniline,457,2,https://webbook.nist.gov/cgi/cbook.cgi?ID=C62533&Mask=4
+Benzaldehyde,452,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C100527&Mask=4
+Benzoic Acid,523.18,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C65850&Mask=4
+Benzene,353.3,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4
+Benzyl Alcohol,478,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C100516&Mask=4
+Bromine,331.95,0.5,https://periodic-table.rsc.org/element/35/Bromine
+"1,2-Butadiene",284.06,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C590192&Mask=4
+"1,3-Butadiene",268.6,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106990&Mask=4
+Butane,273,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4
+Isobutane,262,2,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4
+1-Butanol,390.6,0.8,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4
+2-Butanol,372,1,https://webbook.nist.gov/cgi/cbook.cgi?ID=C78922&Mask=4
+1-Butene,266.8,0.5,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106989&Mask=4
+Butanoic Acid,436,2,https://webbook.nist.gov/cgi/cbook.cgi?ID=C107926&Mask=4

@@ -1,414 +1,363 @@
-﻿Component,Form,T,Cp,Units,,,,,,
-Ethanol,Table,50,37.12,J/molK,,,,,,
-Ethanol,Table,100,41.7,J/molK,,,,,,
-Ethanol,Table,150,46.94,J/molK,,,,,,
-Ethanol,Table,200,52.02,J/molK,,,,,,
-Ethanol,Table,273.15,61.46,J/molK,,,,,,
-Ethanol,Table,298.15,65.21,J/molK,,,,,,
-Ethanol,Table,300,65.49,J/molK,,,,,,
-Ethanol,Table,400,81.22,J/molK,,,,,,
-Ethanol,Table,500,95.78,J/molK,,,,,,
-Ethanol,Table,600,108.24,J/molK,,,,,,
-Ethanol,Table,700,118.83,J/molK,,,,,,
-Ethanol,Table,800,127.92,J/molK,,,,,,
-Ethanol,Table,900,135.81,J/molK,,,,,,
-Ethanol,Table,1000,142.68,J/molK,,,,,,
-Ethanol,Table,1100,148.68,J/molK,,,,,,
-Ethanol,Table,1200,153.92,J/molK,,,,,,
-Ethanol,Table,1300,158.49,J/molK,,,,,,
-Ethanol,Table,1400,162.5,J/molK,,,,,,
-Ethanol,Table,1500,166.01,J/molK,,,,,,
-Ethanol,Table,1750,173,J/molK,,,,,,
-Ethanol,Table,2000,178.2,J/molK,,,,,,
-Ethanol,Table,2250,182,J/molK,,,,,,
-Ethanol,Table,2500,184.9,J/molK,,,,,,
-Ethanol,Table,2750,187,J/molK,,,,,,
-Ethanol,Table,3000,189,J/molK,,,,,,
-Hexane,Table,200,110.58,J/molK,,,,,,
-Hexane,Table,273.15,133.55,J/molK,,,,,,
-Hexane,Table,298.15,142.6,J/molK,,,,,,
-Hexane,Table,300,143.26,J/molK,,,,,,
-Hexane,Table,400,181.54,J/molK,,,,,,
-Hexane,Table,500,217.28,J/molK,,,,,,
-Hexane,Table,600,248.11,J/molK,,,,,,
-Hexane,Table,700,274.05,J/molK,,,,,,
-Hexane,Table,800,296.23,J/molK,,,,,,
-Hexane,Table,900,315.06,J/molK,,,,,,
-Hexane,Table,1000,331.37,J/molK,,,,,,
-Hexane,Table,1100,345.18,J/molK,,,,,,
-Hexane,Table,1200,357.31,J/molK,,,,,,
-Hexane,Table,1300,368.19,J/molK,,,,,,
-Hexane,Table,1400,376.56,J/molK,,,,,,
-Hexane,Table,1500,389.11,J/molK,,,,,,
-Acetaldehyde,Table,50,35.53,J/molK,,,,,,
-Acetaldehyde,Table,100,40.27,J/molK,,,,,,
-Acetaldehyde,Table,150,43.26,J/molK,,,,,,
-Acetaldehyde,Table,200,46.47,J/molK,,,,,,
-Acetaldehyde,Table,273.15,52.8,J/molK,,,,,,
-Acetaldehyde,Table,298.15,55.32,J/molK,,,,,,
-Acetaldehyde,Table,300,55.51,J/molK,,,,,,
-Acetaldehyde,Table,400,66.28,J/molK,,,,,,
-Acetaldehyde,Table,500,76.68,J/molK,,,,,,
-Acetaldehyde,Table,600,85.94,J/molK,,,,,,
-Acetaldehyde,Table,700,94.04,J/molK,,,,,,
-Acetaldehyde,Table,800,101.07,J/molK,,,,,,
-Acetaldehyde,Table,900,107.19,J/molK,,,,,,
-Acetaldehyde,Table,1000,112.49,J/molK,,,,,,
-Acetaldehyde,Table,1100,117.08,J/molK,,,,,,
-Acetaldehyde,Table,1200,121.06,J/molK,,,,,,
-Acetaldehyde,Table,1300,124.5,J/molK,,,,,,
-Acetaldehyde,Table,1400,127.49,J/molK,,,,,,
-Acetaldehyde,Table,1500,130.09,J/molK,,,,,,
-Acetaldehyde,Table,1750,135.22,J/molK,,,,,,
-Acetaldehyde,Table,2000,138.94,J/molK,,,,,,
-Acetaldehyde,Table,2250,141.68,J/molK,,,,,,
-Acetaldehyde,Table,2500,143.75,J/molK,,,,,,
-Acetaldehyde,Table,2750,145.35,J/molK,,,,,,
-Acetaldehyde,Table,3000,146.59,J/molK,,,,,,
-Acetic Acid,Table,50,39.54,J/molK,,,,,,
-Acetic Acid,Table,100,40.42,J/molK,,,,,,
-Acetic Acid,Table,150,42.74,J/molK,,,,,,
-Acetic Acid,Table,200,48.34,J/molK,,,,,,
-Acetic Acid,Table,273.15,59.38,J/molK,,,,,,
-Acetic Acid,Table,298.15,63.44,J/molK,,,,,,
-Acetic Acid,Table,300,63.74,J/molK,,,,,,
-Acetic Acid,Table,400,79.66,J/molK,,,,,,
-Acetic Acid,Table,500,93.93,J/molK,,,,,,
-Acetic Acid,Table,600,106.18,J/molK,,,,,,
-Acetic Acid,Table,700,116.63,J/molK,,,,,,
-Acetic Acid,Table,800,125.5,J/molK,,,,,,
-Acetic Acid,Table,900,132.99,J/molK,,,,,,
-Acetic Acid,Table,1000,139.26,J/molK,,,,,,
-Acetic Acid,Table,1100,144.46,J/molK,,,,,,
-Acetic Acid,Table,1200,148.76,J/molK,,,,,,
-Acetic Acid,Table,1300,152.3,J/molK,,,,,,
-Acetic Acid,Table,1400,155.22,J/molK,,,,,,
-Acetic Acid,Table,1500,157.63,J/molK,,,,,,
-Acetic Anhydride,Table,298.15,99.5,J/molK,,,,,,
-Acetic Anhydride,Table,300,100.04,J/molK,,,,,,
-Acetic Anhydride,Table,400,129.12,J/molK,,,,,,
-Acetic Anhydride,Table,500,153.89,J/molK,,,,,,
-Acetic Anhydride,Table,600,174.14,J/molK,,,,,,
-Acetic Anhydride,Table,700,191.38,J/molK,,,,,,
-Acetic Anhydride,Table,800,204.64,J/molK,,,,,,
-Acetic Anhydride,Table,900,216.06,J/molK,,,,,,
-Acetic Anhydride,Table,1000,226.4,J/molK,,,,,,
-Acetone,Table,100,51.73,J/molK,,,,,,
-Acetone,Table,150,56.18,J/molK,,,,,,
-Acetone,Table,200,61.2,J/molK,,,,,,
-Acetone,Table,273.15,71.09,J/molK,,,,,,
-Acetone,Table,298.15,75.02,J/molK,,,,,,
-Acetone,Table,300,75.32,J/molK,,,,,,
-Acetone,Table,400,92.06,J/molK,,,,,,
-Acetone,Table,500,108.08,J/molK,,,,,,
-Acetone,Table,600,122.2,J/molK,,,,,,
-Acetone,Table,700,134.43,J/molK,,,,,,
-Acetone,Table,800,145,J/molK,,,,,,
-Acetone,Table,900,154.15,J/molK,,,,,,
-Acetone,Table,1000,162.09,J/molK,,,,,,
-Acetone,Table,1100,168.96,J/molK,,,,,,
-Acetone,Table,1200,174.92,J/molK,,,,,,
-Acetone,Table,1300,180.09,J/molK,,,,,,
-Acetone,Table,1400,184.58,J/molK,,,,,,
-Acetone,Table,1500,188.49,J/molK,,,,,,
-Acetylene,Table,100,29.35,J/molK,,,,,,
-Acetylene,Table,200,35.57,J/molK,,,,,,
-Acetylene,Table,298.15,44.04,J/molK,,,,,,
-Acetylene,Table,300,44.17,J/molK,,,,,,
-Acetylene,Table,400,50.39,J/molK,,,,,,
-Acetylene,Table,500,54.75,J/molK,,,,,,
-Acetylene,Table,600,58.12,J/molK,,,,,,
-Acetylene,Table,700,60.97,J/molK,,,,,,
-Acetylene,Table,800,63.51,J/molK,,,,,,
-Acetylene,Table,900,65.83,J/molK,,,,,,
-Acetylene,Table,1000,67.96,J/molK,,,,,,
-Acetylene,Table,1100,69.91,J/molK,,,,,,
-Acetylene,Table,1200,71.69,J/molK,,,,,,
-Acetylene,Table,1300,73.3,J/molK,,,,,,
-Acetylene,Table,1400,74.76,J/molK,,,,,,
-Acetylene,Table,1500,76.08,J/molK,,,,,,
-Acetylene,Table,1600,77.27,J/molK,,,,,,
-Acetylene,Table,1700,78.35,J/molK,,,,,,
-Acetylene,Table,1800,79.32,J/molK,,,,,,
-Acetylene,Table,1900,80.21,J/molK,,,,,,
-Acetylene,Table,2000,81.01,J/molK,,,,,,
-Acetylene,Table,2100,81.74,J/molK,,,,,,
-Acetylene,Table,2200,82.41,J/molK,,,,,,
-Acetylene,Table,2300,83.03,J/molK,,,,,,
-Acetylene,Table,2400,83.6,J/molK,,,,,,
-Acetylene,Table,2500,84.12,J/molK,,,,,,
-Acetylene,Table,2600,84.61,J/molK,,,,,,
-Acetylene,Table,2700,85.06,J/molK,,,,,,
-Acetylene,Table,2800,85.49,J/molK,,,,,,
-Acetylene,Table,2900,85.89,J/molK,,,,,,
-Acetylene,Table,3000,86.26,J/molK,,,,,,
-2-Propenoic Acid,Table,50,41.03,J/molK,,,,,,
-2-Propenoic Acid,Table,100,45.4,J/molK,,,,,,
-2-Propenoic Acid,Table,150,52.33,J/molK,,,,,,
-2-Propenoic Acid,Table,200,61.5,J/molK,,,,,,
-2-Propenoic Acid,Table,273.15,76.61,J/molK,,,,,,
-2-Propenoic Acid,Table,298.15,81.8,J/molK,,,,,,
-2-Propenoic Acid,Table,300,82.18,J/molK,,,,,,
-2-Propenoic Acid,Table,400,101.24,J/molK,,,,,,
-2-Propenoic Acid,Table,500,116.65,J/molK,,,,,,
-2-Propenoic Acid,Table,600,128.73,J/molK,,,,,,
-2-Propenoic Acid,Table,700,138.32,J/molK,,,,,,
-2-Propenoic Acid,Table,800,146.12,J/molK,,,,,,
-2-Propenoic Acid,Table,900,152.6,J/molK,,,,,,
-2-Propenoic Acid,Table,1000,158.08,J/molK,,,,,,
-2-Propenoic Acid,Table,1100,162.8,J/molK,,,,,,
-2-Propenoic Acid,Table,1200,166.8,J/molK,,,,,,
-2-Propenoic Acid,Table,1300,170.2,J/molK,,,,,,
-2-Propenoic Acid,Table,1400,173.2,J/molK,,,,,,
-2-Propenoic Acid,Table,1500,175.8,J/molK,,,,,,
-Benzaldehyde,Table,273.15,102.8,J/molK,,,,,,
-Benzaldehyde,Table,298.15,111.7,J/molK,,,,,,
-Benzaldehyde,Table,300,112.3,J/molK,,,,,,
-Benzaldehyde,Table,400,146.5,J/molK,,,,,,
-Benzaldehyde,Table,500,175.4,J/molK,,,,,,
-Benzaldehyde,Table,600,198.6,J/molK,,,,,,
-Benzaldehyde,Table,700,217.2,J/molK,,,,,,
-Benzaldehyde,Table,800,232.2,J/molK,,,,,,
-Benzaldehyde,Table,900,244.6,J/molK,,,,,,
-Benzaldehyde,Table,1000,255,J/molK,,,,,,
-Benzaldehyde,Table,1100,263.6,J/molK,,,,,,
-Benzaldehyde,Table,1200,271,J/molK,,,,,,
-Benzaldehyde,Table,1300,277.3,J/molK,,,,,,
-Benzaldehyde,Table,1400,282.7,J/molK,,,,,,
-Benzaldehyde,Table,1500,287.3,J/molK,,,,,,
-Benzoic Acid,Table,298.15,103.47,J/molK,,,,,,
-Benzoic Acid,Table,300,104.01,J/molK,,,,,,
-Benzoic Acid,Table,400,138.36,J/molK,,,,,,
-Benzoic Acid,Table,500,170.54,J/molK,,,,,,
-Benzoic Acid,Table,600,196.73,J/molK,,,,,,
-Benzoic Acid,Table,700,217.82,J/molK,,,,,,
-Benzoic Acid,Table,800,234.89,J/molK,,,,,,
-Benzoic Acid,Table,900,248.95,J/molK,,,,,,
-Benzoic Acid,Table,1000,260.66,J/molK,,,,,,
-Benzene,Table,50,33.27,J/molK,,,,,,
-Benzene,Table,100,35.11,J/molK,,,,,,
-Benzene,Table,150,41.94,J/molK,,,,,,
-Benzene,Table,200,53.17,J/molK,,,,,,
-Benzene,Table,273.15,74.55,J/molK,,,,,,
-Benzene,Table,298.15,82.44,J/molK,,,,,,
-Benzene,Table,300,83.02,J/molK,,,,,,
-Benzene,Table,400,113.52,J/molK,,,,,,
-Benzene,Table,500,139.35,J/molK,,,,,,
-Benzene,Table,600,160.09,J/molK,,,,,,
-Benzene,Table,700,176.78,J/molK,,,,,,
-Benzene,Table,800,190.45,J/molK,,,,,,
-Benzene,Table,900,201.82,J/molK,,,,,,
-Benzene,Table,1000,211.41,J/molK,,,,,,
-Benzene,Table,1100,219.56,J/molK,,,,,,
-Benzene,Table,1200,226.52,J/molK,,,,,,
-Benzene,Table,1300,232.49,J/molK,,,,,,
-Benzene,Table,1400,237.65,J/molK,,,,,,
-Benzene,Table,1500,242.11,J/molK,,,,,,
-Benzene,Table,1750,250.91,J/molK,,,,,,
-Benzene,Table,2000,257.26,J/molK,,,,,,
-Benzene,Table,2250,261.95,J/molK,,,,,,
-Benzene,Table,2500,265.5,J/molK,,,,,,
-Benzene,Table,2750,268.23,J/molK,,,,,,
-Benzene,Table,3000,270.37,J/molK,,,,,,
-"1,2-Butadiene",Table,50,35.83,J/molK,,,,,,
-"1,2-Butadiene",Table,100,45.63,J/molK,,,,,,
-"1,2-Butadiene",Table,150,54.41,J/molK,,,,,,
-"1,2-Butadiene",Table,200,62.51,J/molK,,,,,,
-"1,2-Butadiene",Table,273.15,75,J/molK,,,,,,
-"1,2-Butadiene",Table,298.15,79.48,J/molK,,,,,,
-"1,2-Butadiene",Table,300,79.81,J/molK,,,,,,
-"1,2-Butadiene",Table,400,97.62,J/molK,,,,,,
-"1,2-Butadiene",Table,500,113.74,J/molK,,,,,,
-"1,2-Butadiene",Table,600,127.62,J/molK,,,,,,
-"1,2-Butadiene",Table,700,139.54,J/molK,,,,,,
-"1,2-Butadiene",Table,800,149.8,J/molK,,,,,,
-"1,2-Butadiene",Table,900,159.8,J/molK,,,,,,
-"1,2-Butadiene",Table,1000,166.5,J/molK,,,,,,
-"1,2-Butadiene",Table,1100,173.3,J/molK,,,,,,
-"1,2-Butadiene",Table,1200,179.1,J/molK,,,,,,
-"1,2-Butadiene",Table,1300,184.2,J/molK,,,,,,
-"1,2-Butadiene",Table,1400,188.6,J/molK,,,,,,
-"1,2-Butadiene",Table,1500,192.4,J/molK,,,,,,
-"1,3-Butadiene",Table,50,35.09,J/molK,,,,,,
-"1,3-Butadiene",Table,100,41.31,J/molK,,,,,,
-"1,3-Butadiene",Table,150,48.28,J/molK,,,,,,
-"1,3-Butadiene",Table,200,57.14,J/molK,,,,,,
-"1,3-Butadiene",Table,273.15,73.7,J/molK,,,,,,
-"1,3-Butadiene",Table,298.15,79.81,J/molK,,,,,,
-"1,3-Butadiene",Table,300,80.27,J/molK,,,,,,
-"1,3-Butadiene",Table,400,103.44,J/molK,,,,,,
-"1,3-Butadiene",Table,500,122.09,J/molK,,,,,,
-"1,3-Butadiene",Table,600,136.51,J/molK,,,,,,
-"1,3-Butadiene",Table,700,148.04,J/molK,,,,,,
-"1,3-Butadiene",Table,800,157.67,J/molK,,,,,,
-"1,3-Butadiene",Table,900,165.92,J/molK,,,,,,
-"1,3-Butadiene",Table,1000,173.1,J/molK,,,,,,
-"1,3-Butadiene",Table,1100,179.36,J/molK,,,,,,
-"1,3-Butadiene",Table,1200,184.84,J/molK,,,,,,
-"1,3-Butadiene",Table,1300,189.64,J/molK,,,,,,
-"1,3-Butadiene",Table,1400,193.85,J/molK,,,,,,
-"1,3-Butadiene",Table,1500,197.54,J/molK,,,,,,
-Butane,Table,50,38.07,J/molK,,,,,,
-Butane,Table,100,55.35,J/molK,,,,,,
-Butane,Table,150,67.32,J/molK,,,,,,
-Butane,Table,200,76.44,J/molK,,,,,,
-Butane,Table,273.15,92.3,J/molK,,,,,,
-Butane,Table,298.15,98.49,J/molK,,,,,,
-Butane,Table,300,98.95,J/molK,,,,,,
-Butane,Table,400,124.77,J/molK,,,,,,
-Butane,Table,500,148.66,J/molK,,,,,,
-Butane,Table,600,169.28,J/molK,,,,,,
-Butane,Table,700,187.02,J/molK,,,,,,
-Butane,Table,800,202.38,J/molK,,,,,,
-Butane,Table,900,215.73,J/molK,,,,,,
-Butane,Table,1000,227.36,J/molK,,,,,,
-Butane,Table,1100,237.48,J/molK,,,,,,
-Butane,Table,1200,246.27,J/molK,,,,,,
-Butane,Table,1300,253.93,J/molK,,,,,,
-Butane,Table,1400,260.58,J/molK,,,,,,
-Butane,Table,1500,266.4,J/molK,,,,,,
-Isobutane,Table,50,34.81,J/molK,,,,,,
-Isobutane,Table,100,47.28,J/molK,,,,,,
-Isobutane,Table,150,60.29,J/molK,,,,,,
-Isobutane,Table,200,71.84,J/molK,,,,,,
-Isobutane,Table,273.15,89.91,J/molK,,,,,,
-Isobutane,Table,298.15,96.65,J/molK,,,,,,
-Isobutane,Table,300,97.15,J/molK,,,,,,
-Isobutane,Table,400,124.43,J/molK,,,,,,
-Isobutane,Table,500,149.24,J/molK,,,,,,
-Isobutane,Table,600,170.37,J/molK,,,,,,
-Isobutane,Table,700,188.28,J/molK,,,,,,
-Isobutane,Table,800,203.64,J/molK,,,,,,
-Isobutane,Table,900,216.94,J/molK,,,,,,
-Isobutane,Table,1000,228.45,J/molK,,,,,,
-Isobutane,Table,1100,238.49,J/molK,,,,,,
-Isobutane,Table,1200,247.15,J/molK,,,,,,
-Isobutane,Table,1300,254.72,J/molK,,,,,,
-Isobutane,Table,1400,261.29,J/molK,,,,,,
-Isobutane,Table,1500,267.02,J/molK,,,,,,
-1-Butanol,Table,50,42.54,J/molK,,,,,,
-1-Butanol,Table,100,58.33,J/molK,,,,,,
-1-Butanol,Table,150,70.1,J/molK,,,,,,
-1-Butanol,Table,200,81.28,J/molK,,,,,,
-1-Butanol,Table,273.15,100.68,J/molK,,,,,,
-1-Butanol,Table,298.15,108.03,J/molK,,,,,,
-1-Butanol,Table,300,108.58,J/molK,,,,,,
-1-Butanol,Table,400,138.16,J/molK,,,,,,
-1-Butanol,Table,500,164.42,J/molK,,,,,,
-1-Butanol,Table,600,186.38,J/molK,,,,,,
-1-Butanol,Table,700,204.83,J/molK,,,,,,
-1-Butanol,Table,800,220.56,J/molK,,,,,,
-1-Butanol,Table,900,234.15,J/molK,,,,,,
-1-Butanol,Table,1000,245.93,J/molK,,,,,,
-1-Butanol,Table,1100,256.18,J/molK,,,,,,
-1-Butanol,Table,1200,265.1,J/molK,,,,,,
-1-Butanol,Table,1300,272.86,J/molK,,,,,,
-1-Butanol,Table,1400,279.63,J/molK,,,,,,
-1-Butanol,Table,1500,285.54,J/molK,,,,,,
-1-Butanol,Table,1750,297.3,J/molK,,,,,,
-1-Butanol,Table,2000,305.8,J/molK,,,,,,
-1-Butanol,Table,2250,312.2,J/molK,,,,,,
-1-Butanol,Table,2500,316.9,J/molK,,,,,,
-1-Butanol,Table,2750,320.5,J/molK,,,,,,
-1-Butanol,Table,3000,323.2,J/molK,,,"Cp,gas (J/mol*K)",Temperature (K),Reference,Comment
-2-Butanol,Table,50,41.87,J/molK,,,41.87,50,"Thermodynamics Research Center, 1997","p=1 bar. Calculated entropy at 298.15 K is 4.1 J/mol*K higher than the third-law value. Authors [ Chao J., 1986] believe that this is greater than the expected experimental uncertainty and reflects the approximations made in the calculated value. However, it should be noted that other experimental values of S(298.15 K), 357.2 [ Andon R.J.L., 1971] and 358.5 J/mol*K [ Buckley E., 1965], are in better agreement with calculated value. Selected S(T) and Cp(T) values agree with other statistically calculated values [62BER/MCC] within 1 J/mol*K. Values calculated by [ Rodionov P.P., 1969] are up to 9 and 11 J/mol*K lower than selected ones fo Cp(T) and S(T) values, respectively. Please also see Chao J., 1986.; GT"
-2-Butanol,Table,100,59.06,J/molK,,,59.06,100,,
-2-Butanol,Table,150,74.17,J/molK,,,74.17,150,,
-2-Butanol,Table,200,86.94,J/molK,,,86.94,200,,
-2-Butanol,Table,273.15,105.9,J/molK,,,105.9,273.15,,
-2-Butanol,Table,298.15,112.74,J/molK,,,112.74 ± 0.17,298.15,,
-2-Butanol,Table,300,113.25,J/molK,,,113.25,300,,
-2-Butanol,Table,400,140.74,J/molK,,,140.74,400,,
-2-Butanol,Table,500,165.63,J/molK,,,165.63,500,,
-2-Butanol,Table,600,186.83,J/molK,,,186.83,600,,
-2-Butanol,Table,700,204.82,J/molK,,,204.82,700,,
-2-Butanol,Table,800,220.27,J/molK,,,220.27,800,,
-2-Butanol,Table,900,233.65,J/molK,,,233.65,900,,
-2-Butanol,Table,1000,245.3,J/molK,,,245.3,1000,,
-2-Butanol,Table,1100,255.45,J/molK,,,255.45,1100,,
-2-Butanol,Table,1200,264.3,J/molK,,,264.3,1200,,
-2-Butanol,Table,1300,272.03,J/molK,,,272.03,1300,,
-2-Butanol,Table,1400,278.77,J/molK,,,278.77,1400,,
-2-Butanol,Table,1500,284.66,J/molK,,,284.66,1500,,
-2-Butanol,Table,1750,296.4,J/molK,,,296.4,1750,,
-2-Butanol,Table,2000,304.9,J/molK,,,304.9,2000,,
-2-Butanol,Table,2250,311.2,J/molK,,,311.2,2250,,
-2-Butanol,Table,2500,315.9,J/molK,,,315.9,2500,,
-2-Butanol,Table,2750,319.4,J/molK,,,319.4,2750,,
-2-Butanol,Table,3000,322.1,J/molK,,,322.1,3000,,
-1-Butene,Table,50,41.05,J/molK,,,"Cp,gas (J/mol*K)",Temperature (K),Reference,Comment
-1-Butene,Table,100,48.05,J/molK,,,41.05,50,"Thermodynamics Research Center, 1997","p=1 bar. Calculated values of the thermodynamic functions [ Aston J.D., 1946, Kilpatrick J.E., 1946, Durig J.R., 1980, Thermodynamics Research Center, 1997] show some disagreement between authors as well as with experimental data [ Aston J.D., 1946, 2, Wacker P.F., 1947] (up to 3-4 J/mol*K). More reliable experimental data are required to solve available inconsistency.; GT"
-1-Butene,Table,150,56.41,J/molK,,,48.05,100,,
-1-Butene,Table,200,65.19,J/molK,,,56.41,150,,
-1-Butene,Table,273.15,80.03,J/molK,,,65.19,200,,
-1-Butene,Table,298.15,85.56,J/molK,,,80.03,273.15,,
-1-Butene,Table,300,85.98,J/molK,,,85.56,298.15,,
-1-Butene,Table,400,108.48,J/molK,,,85.98,300,,
-1-Butene,Table,500,129.06,J/molK,,,108.48,400,,
-1-Butene,Table,600,146.75,J/molK,,,129.06,500,,
-1-Butene,Table,700,161.88,J/molK,,,146.75,600,,
-1-Butene,Table,800,174.91,J/molK,,,161.88,700,,
-1-Butene,Table,900,186.21,J/molK,,,174.91,800,,
-1-Butene,Table,1000,196.02,J/molK,,,186.21,900,,
-1-Butene,Table,1100,204.55,J/molK,,,196.02,1000,,
-1-Butene,Table,1200,211.96,J/molK,,,204.55,1100,,
-1-Butene,Table,1300,218.41,J/molK,,,211.96,1200,,
-1-Butene,Table,1400,224.02,J/molK,,,218.41,1300,,
-1-Butene,Table,1500,228.91,J/molK,,,224.02,1400,,
-1-Butene,Table,1750,238.64,J/molK,,,228.91,1500,,
-1-Butene,Table,2000,245.7,J/molK,,,238.64,1750,,
-1-Butene,Table,2250,250.92,J/molK,,,245.7,2000,,
-1-Butene,Table,2500,254.85,J/molK,,,250.92,2250,,
-1-Butene,Table,2750,257.85,J/molK,,,254.85,2500,,
-1-Butene,Table,3000,260.16,J/molK,,,257.85,2750,,
-,,,,J/molK,,,260.16,3000,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
-,,,,J/molK,,,,,,
+Component,Form,T,Cp,Units
+Ethanol,Table,50,37.12,J/molK
+Ethanol,Table,100,41.7,J/molK
+Ethanol,Table,150,46.94,J/molK
+Ethanol,Table,200,52.02,J/molK
+Ethanol,Table,273.15,61.46,J/molK
+Ethanol,Table,298.15,65.21,J/molK
+Ethanol,Table,300,65.49,J/molK
+Ethanol,Table,400,81.22,J/molK
+Ethanol,Table,500,95.78,J/molK
+Ethanol,Table,600,108.24,J/molK
+Ethanol,Table,700,118.83,J/molK
+Ethanol,Table,800,127.92,J/molK
+Ethanol,Table,900,135.81,J/molK
+Ethanol,Table,1000,142.68,J/molK
+Ethanol,Table,1100,148.68,J/molK
+Ethanol,Table,1200,153.92,J/molK
+Ethanol,Table,1300,158.49,J/molK
+Ethanol,Table,1400,162.5,J/molK
+Ethanol,Table,1500,166.01,J/molK
+Ethanol,Table,1750,173,J/molK
+Ethanol,Table,2000,178.2,J/molK
+Ethanol,Table,2250,182,J/molK
+Ethanol,Table,2500,184.9,J/molK
+Ethanol,Table,2750,187,J/molK
+Ethanol,Table,3000,189,J/molK
+Hexane,Table,200,110.58,J/molK
+Hexane,Table,273.15,133.55,J/molK
+Hexane,Table,298.15,142.6,J/molK
+Hexane,Table,300,143.26,J/molK
+Hexane,Table,400,181.54,J/molK
+Hexane,Table,500,217.28,J/molK
+Hexane,Table,600,248.11,J/molK
+Hexane,Table,700,274.05,J/molK
+Hexane,Table,800,296.23,J/molK
+Hexane,Table,900,315.06,J/molK
+Hexane,Table,1000,331.37,J/molK
+Hexane,Table,1100,345.18,J/molK
+Hexane,Table,1200,357.31,J/molK
+Hexane,Table,1300,368.19,J/molK
+Hexane,Table,1400,376.56,J/molK
+Hexane,Table,1500,389.11,J/molK
+Acetaldehyde,Table,50,35.53,J/molK
+Acetaldehyde,Table,100,40.27,J/molK
+Acetaldehyde,Table,150,43.26,J/molK
+Acetaldehyde,Table,200,46.47,J/molK
+Acetaldehyde,Table,273.15,52.8,J/molK
+Acetaldehyde,Table,298.15,55.32,J/molK
+Acetaldehyde,Table,300,55.51,J/molK
+Acetaldehyde,Table,400,66.28,J/molK
+Acetaldehyde,Table,500,76.68,J/molK
+Acetaldehyde,Table,600,85.94,J/molK
+Acetaldehyde,Table,700,94.04,J/molK
+Acetaldehyde,Table,800,101.07,J/molK
+Acetaldehyde,Table,900,107.19,J/molK
+Acetaldehyde,Table,1000,112.49,J/molK
+Acetaldehyde,Table,1100,117.08,J/molK
+Acetaldehyde,Table,1200,121.06,J/molK
+Acetaldehyde,Table,1300,124.5,J/molK
+Acetaldehyde,Table,1400,127.49,J/molK
+Acetaldehyde,Table,1500,130.09,J/molK
+Acetaldehyde,Table,1750,135.22,J/molK
+Acetaldehyde,Table,2000,138.94,J/molK
+Acetaldehyde,Table,2250,141.68,J/molK
+Acetaldehyde,Table,2500,143.75,J/molK
+Acetaldehyde,Table,2750,145.35,J/molK
+Acetaldehyde,Table,3000,146.59,J/molK
+Acetic Acid,Table,50,39.54,J/molK
+Acetic Acid,Table,100,40.42,J/molK
+Acetic Acid,Table,150,42.74,J/molK
+Acetic Acid,Table,200,48.34,J/molK
+Acetic Acid,Table,273.15,59.38,J/molK
+Acetic Acid,Table,298.15,63.44,J/molK
+Acetic Acid,Table,300,63.74,J/molK
+Acetic Acid,Table,400,79.66,J/molK
+Acetic Acid,Table,500,93.93,J/molK
+Acetic Acid,Table,600,106.18,J/molK
+Acetic Acid,Table,700,116.63,J/molK
+Acetic Acid,Table,800,125.5,J/molK
+Acetic Acid,Table,900,132.99,J/molK
+Acetic Acid,Table,1000,139.26,J/molK
+Acetic Acid,Table,1100,144.46,J/molK
+Acetic Acid,Table,1200,148.76,J/molK
+Acetic Acid,Table,1300,152.3,J/molK
+Acetic Acid,Table,1400,155.22,J/molK
+Acetic Acid,Table,1500,157.63,J/molK
+Acetic Anhydride,Table,298.15,99.5,J/molK
+Acetic Anhydride,Table,300,100.04,J/molK
+Acetic Anhydride,Table,400,129.12,J/molK
+Acetic Anhydride,Table,500,153.89,J/molK
+Acetic Anhydride,Table,600,174.14,J/molK
+Acetic Anhydride,Table,700,191.38,J/molK
+Acetic Anhydride,Table,800,204.64,J/molK
+Acetic Anhydride,Table,900,216.06,J/molK
+Acetic Anhydride,Table,1000,226.4,J/molK
+Acetone,Table,100,51.73,J/molK
+Acetone,Table,150,56.18,J/molK
+Acetone,Table,200,61.2,J/molK
+Acetone,Table,273.15,71.09,J/molK
+Acetone,Table,298.15,75.02,J/molK
+Acetone,Table,300,75.32,J/molK
+Acetone,Table,400,92.06,J/molK
+Acetone,Table,500,108.08,J/molK
+Acetone,Table,600,122.2,J/molK
+Acetone,Table,700,134.43,J/molK
+Acetone,Table,800,145,J/molK
+Acetone,Table,900,154.15,J/molK
+Acetone,Table,1000,162.09,J/molK
+Acetone,Table,1100,168.96,J/molK
+Acetone,Table,1200,174.92,J/molK
+Acetone,Table,1300,180.09,J/molK
+Acetone,Table,1400,184.58,J/molK
+Acetone,Table,1500,188.49,J/molK
+Acetylene,Table,100,29.35,J/molK
+Acetylene,Table,200,35.57,J/molK
+Acetylene,Table,298.15,44.04,J/molK
+Acetylene,Table,300,44.17,J/molK
+Acetylene,Table,400,50.39,J/molK
+Acetylene,Table,500,54.75,J/molK
+Acetylene,Table,600,58.12,J/molK
+Acetylene,Table,700,60.97,J/molK
+Acetylene,Table,800,63.51,J/molK
+Acetylene,Table,900,65.83,J/molK
+Acetylene,Table,1000,67.96,J/molK
+Acetylene,Table,1100,69.91,J/molK
+Acetylene,Table,1200,71.69,J/molK
+Acetylene,Table,1300,73.3,J/molK
+Acetylene,Table,1400,74.76,J/molK
+Acetylene,Table,1500,76.08,J/molK
+Acetylene,Table,1600,77.27,J/molK
+Acetylene,Table,1700,78.35,J/molK
+Acetylene,Table,1800,79.32,J/molK
+Acetylene,Table,1900,80.21,J/molK
+Acetylene,Table,2000,81.01,J/molK
+Acetylene,Table,2100,81.74,J/molK
+Acetylene,Table,2200,82.41,J/molK
+Acetylene,Table,2300,83.03,J/molK
+Acetylene,Table,2400,83.6,J/molK
+Acetylene,Table,2500,84.12,J/molK
+Acetylene,Table,2600,84.61,J/molK
+Acetylene,Table,2700,85.06,J/molK
+Acetylene,Table,2800,85.49,J/molK
+Acetylene,Table,2900,85.89,J/molK
+Acetylene,Table,3000,86.26,J/molK
+2-Propenoic Acid,Table,50,41.03,J/molK
+2-Propenoic Acid,Table,100,45.4,J/molK
+2-Propenoic Acid,Table,150,52.33,J/molK
+2-Propenoic Acid,Table,200,61.5,J/molK
+2-Propenoic Acid,Table,273.15,76.61,J/molK
+2-Propenoic Acid,Table,298.15,81.8,J/molK
+2-Propenoic Acid,Table,300,82.18,J/molK
+2-Propenoic Acid,Table,400,101.24,J/molK
+2-Propenoic Acid,Table,500,116.65,J/molK
+2-Propenoic Acid,Table,600,128.73,J/molK
+2-Propenoic Acid,Table,700,138.32,J/molK
+2-Propenoic Acid,Table,800,146.12,J/molK
+2-Propenoic Acid,Table,900,152.6,J/molK
+2-Propenoic Acid,Table,1000,158.08,J/molK
+2-Propenoic Acid,Table,1100,162.8,J/molK
+2-Propenoic Acid,Table,1200,166.8,J/molK
+2-Propenoic Acid,Table,1300,170.2,J/molK
+2-Propenoic Acid,Table,1400,173.2,J/molK
+2-Propenoic Acid,Table,1500,175.8,J/molK
+Benzaldehyde,Table,273.15,102.8,J/molK
+Benzaldehyde,Table,298.15,111.7,J/molK
+Benzaldehyde,Table,300,112.3,J/molK
+Benzaldehyde,Table,400,146.5,J/molK
+Benzaldehyde,Table,500,175.4,J/molK
+Benzaldehyde,Table,600,198.6,J/molK
+Benzaldehyde,Table,700,217.2,J/molK
+Benzaldehyde,Table,800,232.2,J/molK
+Benzaldehyde,Table,900,244.6,J/molK
+Benzaldehyde,Table,1000,255,J/molK
+Benzaldehyde,Table,1100,263.6,J/molK
+Benzaldehyde,Table,1200,271,J/molK
+Benzaldehyde,Table,1300,277.3,J/molK
+Benzaldehyde,Table,1400,282.7,J/molK
+Benzaldehyde,Table,1500,287.3,J/molK
+Benzoic Acid,Table,298.15,103.47,J/molK
+Benzoic Acid,Table,300,104.01,J/molK
+Benzoic Acid,Table,400,138.36,J/molK
+Benzoic Acid,Table,500,170.54,J/molK
+Benzoic Acid,Table,600,196.73,J/molK
+Benzoic Acid,Table,700,217.82,J/molK
+Benzoic Acid,Table,800,234.89,J/molK
+Benzoic Acid,Table,900,248.95,J/molK
+Benzoic Acid,Table,1000,260.66,J/molK
+Benzene,Table,50,33.27,J/molK
+Benzene,Table,100,35.11,J/molK
+Benzene,Table,150,41.94,J/molK
+Benzene,Table,200,53.17,J/molK
+Benzene,Table,273.15,74.55,J/molK
+Benzene,Table,298.15,82.44,J/molK
+Benzene,Table,300,83.02,J/molK
+Benzene,Table,400,113.52,J/molK
+Benzene,Table,500,139.35,J/molK
+Benzene,Table,600,160.09,J/molK
+Benzene,Table,700,176.78,J/molK
+Benzene,Table,800,190.45,J/molK
+Benzene,Table,900,201.82,J/molK
+Benzene,Table,1000,211.41,J/molK
+Benzene,Table,1100,219.56,J/molK
+Benzene,Table,1200,226.52,J/molK
+Benzene,Table,1300,232.49,J/molK
+Benzene,Table,1400,237.65,J/molK
+Benzene,Table,1500,242.11,J/molK
+Benzene,Table,1750,250.91,J/molK
+Benzene,Table,2000,257.26,J/molK
+Benzene,Table,2250,261.95,J/molK
+Benzene,Table,2500,265.5,J/molK
+Benzene,Table,2750,268.23,J/molK
+Benzene,Table,3000,270.37,J/molK
+"1,2-Butadiene",Table,50,35.83,J/molK
+"1,2-Butadiene",Table,100,45.63,J/molK
+"1,2-Butadiene",Table,150,54.41,J/molK
+"1,2-Butadiene",Table,200,62.51,J/molK
+"1,2-Butadiene",Table,273.15,75,J/molK
+"1,2-Butadiene",Table,298.15,79.48,J/molK
+"1,2-Butadiene",Table,300,79.81,J/molK
+"1,2-Butadiene",Table,400,97.62,J/molK
+"1,2-Butadiene",Table,500,113.74,J/molK
+"1,2-Butadiene",Table,600,127.62,J/molK
+"1,2-Butadiene",Table,700,139.54,J/molK
+"1,2-Butadiene",Table,800,149.8,J/molK
+"1,2-Butadiene",Table,900,159.8,J/molK
+"1,2-Butadiene",Table,1000,166.5,J/molK
+"1,2-Butadiene",Table,1100,173.3,J/molK
+"1,2-Butadiene",Table,1200,179.1,J/molK
+"1,2-Butadiene",Table,1300,184.2,J/molK
+"1,2-Butadiene",Table,1400,188.6,J/molK
+"1,2-Butadiene",Table,1500,192.4,J/molK
+"1,3-Butadiene",Table,50,35.09,J/molK
+"1,3-Butadiene",Table,100,41.31,J/molK
+"1,3-Butadiene",Table,150,48.28,J/molK
+"1,3-Butadiene",Table,200,57.14,J/molK
+"1,3-Butadiene",Table,273.15,73.7,J/molK
+"1,3-Butadiene",Table,298.15,79.81,J/molK
+"1,3-Butadiene",Table,300,80.27,J/molK
+"1,3-Butadiene",Table,400,103.44,J/molK
+"1,3-Butadiene",Table,500,122.09,J/molK
+"1,3-Butadiene",Table,600,136.51,J/molK
+"1,3-Butadiene",Table,700,148.04,J/molK
+"1,3-Butadiene",Table,800,157.67,J/molK
+"1,3-Butadiene",Table,900,165.92,J/molK
+"1,3-Butadiene",Table,1000,173.1,J/molK
+"1,3-Butadiene",Table,1100,179.36,J/molK
+"1,3-Butadiene",Table,1200,184.84,J/molK
+"1,3-Butadiene",Table,1300,189.64,J/molK
+"1,3-Butadiene",Table,1400,193.85,J/molK
+"1,3-Butadiene",Table,1500,197.54,J/molK
+Butane,Table,50,38.07,J/molK
+Butane,Table,100,55.35,J/molK
+Butane,Table,150,67.32,J/molK
+Butane,Table,200,76.44,J/molK
+Butane,Table,273.15,92.3,J/molK
+Butane,Table,298.15,98.49,J/molK
+Butane,Table,300,98.95,J/molK
+Butane,Table,400,124.77,J/molK
+Butane,Table,500,148.66,J/molK
+Butane,Table,600,169.28,J/molK
+Butane,Table,700,187.02,J/molK
+Butane,Table,800,202.38,J/molK
+Butane,Table,900,215.73,J/molK
+Butane,Table,1000,227.36,J/molK
+Butane,Table,1100,237.48,J/molK
+Butane,Table,1200,246.27,J/molK
+Butane,Table,1300,253.93,J/molK
+Butane,Table,1400,260.58,J/molK
+Butane,Table,1500,266.4,J/molK
+Isobutane,Table,50,34.81,J/molK
+Isobutane,Table,100,47.28,J/molK
+Isobutane,Table,150,60.29,J/molK
+Isobutane,Table,200,71.84,J/molK
+Isobutane,Table,273.15,89.91,J/molK
+Isobutane,Table,298.15,96.65,J/molK
+Isobutane,Table,300,97.15,J/molK
+Isobutane,Table,400,124.43,J/molK
+Isobutane,Table,500,149.24,J/molK
+Isobutane,Table,600,170.37,J/molK
+Isobutane,Table,700,188.28,J/molK
+Isobutane,Table,800,203.64,J/molK
+Isobutane,Table,900,216.94,J/molK
+Isobutane,Table,1000,228.45,J/molK
+Isobutane,Table,1100,238.49,J/molK
+Isobutane,Table,1200,247.15,J/molK
+Isobutane,Table,1300,254.72,J/molK
+Isobutane,Table,1400,261.29,J/molK
+Isobutane,Table,1500,267.02,J/molK
+1-Butanol,Table,50,42.54,J/molK
+1-Butanol,Table,100,58.33,J/molK
+1-Butanol,Table,150,70.1,J/molK
+1-Butanol,Table,200,81.28,J/molK
+1-Butanol,Table,273.15,100.68,J/molK
+1-Butanol,Table,298.15,108.03,J/molK
+1-Butanol,Table,300,108.58,J/molK
+1-Butanol,Table,400,138.16,J/molK
+1-Butanol,Table,500,164.42,J/molK
+1-Butanol,Table,600,186.38,J/molK
+1-Butanol,Table,700,204.83,J/molK
+1-Butanol,Table,800,220.56,J/molK
+1-Butanol,Table,900,234.15,J/molK
+1-Butanol,Table,1000,245.93,J/molK
+1-Butanol,Table,1100,256.18,J/molK
+1-Butanol,Table,1200,265.1,J/molK
+1-Butanol,Table,1300,272.86,J/molK
+1-Butanol,Table,1400,279.63,J/molK
+1-Butanol,Table,1500,285.54,J/molK
+1-Butanol,Table,1750,297.3,J/molK
+1-Butanol,Table,2000,305.8,J/molK
+1-Butanol,Table,2250,312.2,J/molK
+1-Butanol,Table,2500,316.9,J/molK
+1-Butanol,Table,2750,320.5,J/molK
+1-Butanol,Table,3000,323.2,J/molK
+2-Butanol,Table,50,41.87,J/molK
+2-Butanol,Table,100,59.06,J/molK
+2-Butanol,Table,150,74.17,J/molK
+2-Butanol,Table,200,86.94,J/molK
+2-Butanol,Table,273.15,105.9,J/molK
+2-Butanol,Table,298.15,112.74,J/molK
+2-Butanol,Table,300,113.25,J/molK
+2-Butanol,Table,400,140.74,J/molK
+2-Butanol,Table,500,165.63,J/molK
+2-Butanol,Table,600,186.83,J/molK
+2-Butanol,Table,700,204.82,J/molK
+2-Butanol,Table,800,220.27,J/molK
+2-Butanol,Table,900,233.65,J/molK
+2-Butanol,Table,1000,245.3,J/molK
+2-Butanol,Table,1100,255.45,J/molK
+2-Butanol,Table,1200,264.3,J/molK
+2-Butanol,Table,1300,272.03,J/molK
+2-Butanol,Table,1400,278.77,J/molK
+2-Butanol,Table,1500,284.66,J/molK
+2-Butanol,Table,1750,296.4,J/molK
+2-Butanol,Table,2000,304.9,J/molK
+2-Butanol,Table,2250,311.2,J/molK
+2-Butanol,Table,2500,315.9,J/molK
+2-Butanol,Table,2750,319.4,J/molK
+2-Butanol,Table,3000,322.1,J/molK
+1-Butene,Table,50,41.05,J/molK
+1-Butene,Table,100,48.05,J/molK
+1-Butene,Table,150,56.41,J/molK
+1-Butene,Table,200,65.19,J/molK
+1-Butene,Table,273.15,80.03,J/molK
+1-Butene,Table,298.15,85.56,J/molK
+1-Butene,Table,300,85.98,J/molK
+1-Butene,Table,400,108.48,J/molK
+1-Butene,Table,500,129.06,J/molK
+1-Butene,Table,600,146.75,J/molK
+1-Butene,Table,700,161.88,J/molK
+1-Butene,Table,800,174.91,J/molK
+1-Butene,Table,900,186.21,J/molK
+1-Butene,Table,1000,196.02,J/molK
+1-Butene,Table,1100,204.55,J/molK
+1-Butene,Table,1200,211.96,J/molK
+1-Butene,Table,1300,218.41,J/molK
+1-Butene,Table,1400,224.02,J/molK
+1-Butene,Table,1500,228.91,J/molK
+1-Butene,Table,1750,238.64,J/molK
+1-Butene,Table,2000,245.7,J/molK
+1-Butene,Table,2250,250.92,J/molK
+1-Butene,Table,2500,254.85,J/molK
+1-Butene,Table,2750,257.85,J/molK
+1-Butene,Table,3000,260.16,J/molK

@@ -7,7 +7,8 @@
             "Tmin": 364.8,
             "Tmax": 513.91,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4"
         },
         {
             "A": 5.24677,
@@ -16,7 +17,8 @@
             "Tmin": 292.77,
             "Tmax": 366.63,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4"
         },
         {
             "A": 5.37229,
@@ -25,7 +27,8 @@
             "Tmin": 273.0,
             "Tmax": 351.7,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4"
         }
     ],
     "Hexane": [
@@ -33,10 +36,11 @@
             "A": 3.45604,
             "B": 1044.038,
             "C": -53.893,
-            "Tmin": 177.0,
+            "Tmin": 177.7,
             "Tmax": 264.93,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C110543&Mask=4"
         },
         {
             "A": 4.00266,
@@ -45,7 +49,18 @@
             "Tmin": 286.18,
             "Tmax": 342.69,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C110543&Mask=4"
+        },
+        {
+            "A": 4.00139,
+            "B": 1170.875,
+            "C": -48.833,
+            "Tmin": 250.0,
+            "Tmax": 358.0,
+            "Tunit": "K",
+            "Punit": "bar",
+            "Source": "Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)"
         }
     ],
     "Acetaldehyde": [
@@ -56,7 +71,8 @@
             "Tmin": 293.4,
             "Tmax": 377.5,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C75070&Mask=4"
         },
         {
             "A": 5.1883,
@@ -65,7 +81,8 @@
             "Tmin": 272.9,
             "Tmax": 307.6,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C75070&Mask=4"
         }
     ],
     "Acetic Acid": [
@@ -76,7 +93,8 @@
             "Tmin": 290.26,
             "Tmax": 391.01,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C64197&Mask=4"
         }
     ],
     "Acetic Anhydride": [
@@ -84,10 +102,11 @@
             "A": 4.24655,
             "B": 1427.77,
             "C": -75.113,
-            "Tmin": 355.99,
+            "Tmin": 335.99,
             "Tmax": 412.57,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4"
         }
     ],
     "Acetone": [
@@ -98,7 +117,8 @@
             "Tmin": 259.16,
             "Tmax": 507.6,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C67641&Mask=4"
         }
     ],
     "Acetylene": [
@@ -109,7 +129,8 @@
             "Tmin": 214.64,
             "Tmax": 308.33,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=4"
         },
         {
             "A": 4.19598,
@@ -118,38 +139,20 @@
             "Tmin": 192.59,
             "Tmax": 206.3,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=4"
         }
     ],
     "2-Propenoic Acid": [
         {
-            "A": 3.18757,
-            "B": 506.713,
-            "C": -80.713,
-            "Tmin": 164.0,
-            "Tmax": 239.6,
+            "A": 5.48745,
+            "B": 2184.538,
+            "C": -15.491,
+            "Tmin": 300.0,
+            "Tmax": 415.0,
             "Tunit": "K",
-            "Punit": "bar"
-        },
-        {
-            "A": 4.86886,
-            "B": 1113.928,
-            "C": -10.409,
-            "Tmin": 239.6,
-            "Tmax": 371.5,
-            "Tunit": "K",
-            "Punit": "bar"
-        }
-    ],
-    "Ammonium Nitrate": [
-        {
-            "A": 7.47687,
-            "B": 1118.72,
-            "C": 245.15,
-            "Tmin": -70.0,
-            "Tmax": 80.0,
-            "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)"
         }
     ],
     "Aniline": [
@@ -160,7 +163,8 @@
             "Tmin": 304.0,
             "Tmax": 457.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C62533&Mask=4"
         }
     ],
     "Benzaldehyde": [
@@ -171,7 +175,8 @@
             "Tmin": 273.14,
             "Tmax": 322.06,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C100527&Mask=4"
         },
         {
             "A": 3.87652,
@@ -180,18 +185,20 @@
             "Tmin": 299.4,
             "Tmax": 452.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C100527&Mask=4"
         }
     ],
     "Benzoic Acid": [
         {
             "A": 4.47834,
             "B": 1771.357,
-            "C": -127.357,
-            "Tmin": 396.0,
+            "C": -127.484,
+            "Tmin": 369.0,
             "Tmax": 522.4,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C65850&Mask=4"
         }
     ],
     "Benzene": [
@@ -202,7 +209,8 @@
             "Tmin": 333.4,
             "Tmax": 373.5,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4"
         },
         {
             "A": 0.14591,
@@ -211,7 +219,8 @@
             "Tmin": 297.9,
             "Tmax": 318.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4"
         },
         {
             "A": 4.60362,
@@ -220,7 +229,8 @@
             "Tmin": 421.56,
             "Tmax": 554.8,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4"
         },
         {
             "A": 4.01814,
@@ -229,7 +239,8 @@
             "Tmin": 287.7,
             "Tmax": 354.07,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4"
         }
     ],
     "Benzyl Alcohol": [
@@ -240,7 +251,8 @@
             "Tmin": 395.67,
             "Tmax": 478.56,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C100516&Mask=4"
         }
     ],
     "Bromine": [
@@ -251,27 +263,30 @@
             "Tmin": 343.0,
             "Tmax": 383.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7726956&Mask=4"
         },
         {
             "A": 2.94529,
             "B": 638.258,
             "C": -115.144,
-            "Tmin": 224.0,
+            "Tmin": 224.5,
             "Tmax": 331.4,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7726956&Mask=4"
         }
     ],
     "1,2-Butadiene": [
         {
-            "A": 3.78159,
-            "B": 941.601,
-            "C": -42.595,
-            "Tmin": 184.0,
-            "Tmax": 291.7,
+            "A": 4.315,
+            "B": 1131.55,
+            "C": -21.2,
+            "Tmin": 209.0,
+            "Tmax": 290.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)"
         }
     ],
     "1,3-Butadiene": [
@@ -282,7 +297,8 @@
             "Tmin": 197.7,
             "Tmax": 271.7,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106990&Mask=4"
         }
     ],
     "Butane": [
@@ -293,7 +309,8 @@
             "Tmin": 135.42,
             "Tmax": 212.89,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4"
         },
         {
             "A": 4.35576,
@@ -302,7 +319,8 @@
             "Tmin": 272.66,
             "Tmax": 425.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4"
         },
         {
             "A": 3.85002,
@@ -311,18 +329,20 @@
             "Tmin": 195.11,
             "Tmax": 272.81,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4"
         }
     ],
     "Isobutane": [
         {
             "A": 4.3281,
             "B": 1132.108,
-            "C": 0.9818,
+            "C": 0.918,
             "Tmin": 261.31,
             "Tmax": 408.12,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4"
         },
         {
             "A": 3.94417,
@@ -331,7 +351,8 @@
             "Tmin": 188.06,
             "Tmax": 261.54,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4"
         }
     ],
     "1-Butanol": [
@@ -342,7 +363,8 @@
             "Tmin": 295.8,
             "Tmax": 391.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4"
         },
         {
             "A": 4.39031,
@@ -351,7 +373,8 @@
             "Tmin": 391.0,
             "Tmax": 479.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4"
         },
         {
             "A": 4.42921,
@@ -360,7 +383,8 @@
             "Tmin": 419.34,
             "Tmax": 562.98,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4"
         },
         {
             "A": 4.50393,
@@ -369,7 +393,8 @@
             "Tmin": 362.36,
             "Tmax": 398.84,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4"
         }
     ],
     "2-Butanol": [
@@ -380,16 +405,18 @@
             "Tmin": 422.11,
             "Tmax": 535.9,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C78922&Mask=4"
         },
         {
             "A": 4.32943,
             "B": 1158.672,
             "C": -104.683,
-            "Tmin": 343.54,
+            "Tmin": 345.54,
             "Tmax": 380.3,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C78922&Mask=4"
         }
     ],
     "1-Butene": [
@@ -400,7 +427,18 @@
             "Tmin": 195.7,
             "Tmax": 269.4,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C106989&Mask=4"
+        },
+        {
+            "A": 3.9178,
+            "B": 908.8,
+            "C": -34.615,
+            "Tmin": 194.0,
+            "Tmax": 288.0,
+            "Tunit": "K",
+            "Punit": "bar",
+            "Source": "Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)"
         }
     ],
     "Butanoic Acid": [
@@ -411,7 +449,8 @@
             "Tmin": 293.0,
             "Tmax": 423.0,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C107926&Mask=4"
         },
         {
             "A": 4.90904,
@@ -420,7 +459,8 @@
             "Tmin": 364.07,
             "Tmax": 436.4,
             "Tunit": "K",
-            "Punit": "bar"
+            "Punit": "bar",
+            "Source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C107926&Mask=4"
         }
     ]
 }
