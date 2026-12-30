@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemeng-toolkit"
+version = "0.1.0"
+description = "Python toolkit for chemical engineering modeling, simulation and data analysis"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "pritchettwes-chee" }]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+notebooks = ["chemeng-toolkit[plot]", "jupyterlab", "pandas>=2.1"]
+# pandas is used by the scripts that rebuild data/processed from data/raw
+dev = ["pandas>=2.1", "pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/pritchettwes-chee/chemeng-toolkit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+chemeng_toolkit = ["data/raw/*.csv", "data/processed/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
