@@ -1,2 +1,119 @@
 # chemeng-toolkit
-Python toolkit for chemical engineering modeling, simulation and data analysis
+
+A Python library for chemical engineering property calculations. Look up vapor
+pressures, boiling points and heat capacities for common compounds, then use
+them in phase equilibrium and ideal gas problems.
+
+![T-x-y diagram of isobutane and butane at 5 bar, showing the bubble point and dew point curves](docs/images/txy_isobutane_butane.png)
+
+*Boiling diagram for an isobutane and butane mixture, drawn by the
+[worked example](#worked-example-a-boiling-diagram) below.*
+
+## What works today
+
+| Function | What it does |
+|---|---|
+| `get_antoine` | Vapor pressure at a temperature, or boiling temperature at a pressure, from the Antoine equation |
+| `get_cp` | Heat capacity at a temperature |
+| `get_raoults` | Partial pressure or temperature from Raoult's law, or the missing variable in the ideal gas law |
+
+Reactor models, optimization and data analysis are not built yet.
+
+## Install
+
+You need Python 3.11 or newer and Git.
+
+```bash
+git clone https://github.com/pritchettwes-chee/chemeng-toolkit.git
+cd chemeng-toolkit
+python -m venv .venv
+source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install ".[plot]"
+```
+
+The `plot` option adds Matplotlib, which the worked example needs. Use
+`pip install .` if you only want the calculations.
+
+## Quick start
+
+```python
+from chemeng_toolkit.thermo import get_antoine, get_cp, get_raoults
+
+# Vapor pressure of acetone at 300 K
+P, unit = get_antoine("Acetone", T=300)
+print(f"{P:.3f} {unit}")  # 0.331 bar
+
+# Boiling point of acetone at 1 atm (1.01325 bar)
+T, unit = get_antoine("Acetone", P=1.01325)
+print(f"{T:.1f} {unit}")  # 329.4 K
+
+# Heat capacity of ethanol at 298.15 K, in J/(mol K)
+print(f"{get_cp('Ethanol', T=298.15):.1f}")  # 69.2
+
+# Partial pressure of butane over a liquid that is 40 mol% butane at 300 K
+P, unit = get_raoults("Butane", T=300, x=0.4)
+print(f"{P:.3f} {unit}")  # 1.028 bar
+```
+
+Temperatures are in kelvin and Antoine pressures are in bar.
+
+## Worked example: a boiling diagram
+
+Isobutane and butane are similar molecules, so their mixtures follow Raoult's
+law closely. At what temperature does a 50/50 liquid mixture start to boil at
+5 bar, and what is in the first vapor?
+
+At each temperature *T*, the liquid fraction *x* and vapor fraction *y* of
+isobutane that coexist at pressure *P* are
+
+$$x = \frac{P - P^{sat}_{butane}}{P^{sat}_{isobutane} - P^{sat}_{butane}} \qquad y = \frac{x P^{sat}_{isobutane}}{P}$$
+
+`get_antoine` supplies both vapor pressures, and the boiling points that set the
+temperature range:
+
+```python
+import numpy as np
+from chemeng_toolkit.thermo import get_antoine
+
+P = 5.0  # bar
+T_isobutane, _ = get_antoine("Isobutane", P=P)
+T_butane, _ = get_antoine("Butane", P=P)
+T = np.linspace(T_isobutane, T_butane, 50)
+
+psat_isobutane = np.array([get_antoine("Isobutane", T=t)[0] for t in T])
+psat_butane = np.array([get_antoine("Butane", T=t)[0] for t in T])
+
+x = (P - psat_butane) / (psat_isobutane - psat_butane)
+y = x * psat_isobutane / P
+```
+
+The full script, [examples/plot_txy.py](examples/plot_txy.py), also draws the
+plot at the top of this page. Run it from the repository folder:
+
+```bash
+python examples/plot_txy.py
+```
+
+```text
+Isobutane boils at 311.0 K and butane at 323.5 K at 5 bar.
+A 50/50 liquid starts to boil at 316.8 K; the first vapor is 58% isobutane.
+Saved txy_isobutane_butane.png
+```
+
+The vapor holds more isobutane than the liquid because isobutane boils at the
+lower temperature. That difference is what a distillation column uses to
+separate the two.
+
+## Limits
+
+- Raoult's law assumes an ideal mixture. It is a poor fit for mixtures such as
+  ethanol and water.
+- Each property fit covers a limited temperature range. The functions print a
+  warning when you go outside it.
+- Results are meant for coursework and estimates. Check values against a primary
+  source before using them in a design.
+
+## Data
+
+The Antoine and Shomate constants and the heat capacity tables are in
+[src/chemeng_toolkit/data/raw](src/chemeng_toolkit/data/raw).
