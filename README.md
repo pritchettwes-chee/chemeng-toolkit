@@ -4,7 +4,7 @@
 
 A Python library for chemical engineering property calculations. Look up vapor
 pressures, boiling points and heat capacities for common compounds, then use
-them in phase equilibrium and ideal gas problems.
+them in flash, phase equilibrium and ideal gas problems.
 
 ![T-x-y diagram of isobutane and butane at 5 bar, showing the bubble point and dew point curves](docs/images/txy_isobutane_butane.png)
 
@@ -18,6 +18,7 @@ them in phase equilibrium and ideal gas problems.
 | `get_antoine` | Vapor pressure at a temperature, or boiling temperature at a pressure, from the Antoine equation |
 | `get_cp` | Heat capacity at a temperature |
 | `get_raoults` | Partial pressure or temperature from Raoult's law, or the missing variable in the ideal gas law |
+| `flash_isothermal` | How much of a mixture vaporizes at a fixed temperature and pressure, and what each phase contains |
 
 Reactor models, optimization and data analysis are not built yet.
 
@@ -58,6 +59,24 @@ print(f"{P:.3f} {unit}")  # 1.028 bar
 ```
 
 Temperatures are in kelvin and Antoine pressures are in bar.
+
+A flash calculation takes the feed as mole fractions:
+
+```python
+from chemeng_toolkit.flash import flash_isothermal
+
+# 60 mol% acetone and 40 mol% ethanol at 65 °C and 1 atm
+result = flash_isothermal({"Acetone": 0.6, "Ethanol": 0.4}, T=338.15, P=1.01325)
+
+print(result.phase)                    # two-phase
+print(f"{result.vapor_fraction:.4f}")  # 0.2317
+print(f"{result.x['Acetone']:.4f}")    # 0.5565 in the liquid
+print(f"{result.y['Acetone']:.4f}")    # 0.7442 in the vapor
+```
+
+[notebooks/02_flash.ipynb](notebooks/02_flash.ipynb) checks this case against a
+published answer, and [examples/run_flash.py](examples/run_flash.py) runs it at
+three pressures.
 
 ## Worked example: a boiling diagram
 
@@ -108,8 +127,10 @@ separate the two.
 
 ## Limits
 
-- Raoult's law assumes an ideal mixture. It is a poor fit for mixtures such as
+- Raoult's law and the flash calculation assume an ideal mixture. That is a poor fit for mixtures such as
   ethanol and water.
+- The flash calculation fixes temperature and pressure. It does not find the heat
+  required.
 - Each property fit covers a limited temperature range. The functions print a
   warning when you go outside it.
 - Results are meant for coursework and estimates. Check values against a primary
