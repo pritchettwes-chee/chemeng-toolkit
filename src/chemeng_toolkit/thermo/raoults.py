@@ -1,4 +1,4 @@
-from thermo import get_antoine
+from .antoine import get_antoine
 
 def get_raoults(
     component,
