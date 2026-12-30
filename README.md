@@ -16,9 +16,12 @@ them in flash, phase equilibrium and ideal gas problems.
 | Function | What it does |
 |---|---|
 | `get_antoine` | Vapor pressure at a temperature, or boiling temperature at a pressure, from the Antoine equation |
-| `get_cp` | Heat capacity at a temperature |
+| `get_cp` | Ideal gas heat capacity at a temperature |
 | `get_raoults` | Partial pressure or temperature from Raoult's law, or the missing variable in the ideal gas law |
 | `flash_isothermal` | How much of a mixture vaporizes at a fixed temperature and pressure, and what each phase contains |
+
+The three property functions accept a single number or a NumPy array. The data covers
+22 compounds for vapor pressure and 20 for heat capacity, mostly small organics.
 
 Reactor models, optimization and data analysis are not built yet.
 
@@ -101,8 +104,8 @@ T_isobutane, _ = get_antoine("Isobutane", P=P)
 T_butane, _ = get_antoine("Butane", P=P)
 T = np.linspace(T_isobutane, T_butane, 50)
 
-psat_isobutane = np.array([get_antoine("Isobutane", T=t)[0] for t in T])
-psat_butane = np.array([get_antoine("Butane", T=t)[0] for t in T])
+psat_isobutane, _ = get_antoine("Isobutane", T=T)
+psat_butane, _ = get_antoine("Butane", T=T)
 
 x = (P - psat_butane) / (psat_isobutane - psat_butane)
 y = x * psat_isobutane / P
@@ -131,12 +134,13 @@ separate the two.
   ethanol and water.
 - The flash calculation fixes temperature and pressure. It does not find the heat
   required.
-- Each property fit covers a limited temperature range. The functions print a
-  warning when you go outside it.
+- The property data covers a limited temperature range for each compound. The
+  functions warn you when you go outside it.
 - Results are meant for coursework and estimates. Check values against a primary
   source before using them in a design.
 
 ## Data
 
-The Antoine and Shomate constants and the heat capacity tables are in
-[src/chemeng_toolkit/data/raw](src/chemeng_toolkit/data/raw).
+Most values come from the NIST Chemistry WebBook.
+[SOURCES.md](src/chemeng_toolkit/data/SOURCES.md) lists where each set comes from
+and its known limits.

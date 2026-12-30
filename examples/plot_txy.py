@@ -24,8 +24,8 @@ T_heavy, _ = get_antoine(HEAVY, P=P)
 T = np.linspace(T_light, T_heavy, 50)
 
 # Vapor pressures (bar) at each temperature.
-psat_light = np.array([get_antoine(LIGHT, T=t)[0] for t in T])
-psat_heavy = np.array([get_antoine(HEAVY, T=t)[0] for t in T])
+psat_light, _ = get_antoine(LIGHT, T=T)
+psat_heavy, _ = get_antoine(HEAVY, T=T)
 
 # Raoult's law: P = x*Psat_light + (1 - x)*Psat_heavy, then y = x*Psat_light/P.
 x = (P - psat_heavy) / (psat_light - psat_heavy)
