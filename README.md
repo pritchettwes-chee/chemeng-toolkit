@@ -19,6 +19,7 @@ them in flash, phase equilibrium and ideal gas problems.
 | `get_cp` | Ideal gas heat capacity at a temperature |
 | `get_raoults` | Partial pressure or temperature from Raoult's law, or the missing variable in the ideal gas law |
 | `flash_isothermal` | How much of a mixture vaporizes at a fixed temperature and pressure, and what each phase contains |
+| `NRTL` | Activity coefficients for non-ideal liquid mixtures, for use in the flash |
 
 The three property functions accept a single number or a NumPy array. The data covers
 22 compounds for vapor pressure and 20 for heat capacity, mostly small organics.
@@ -77,8 +78,34 @@ print(f"{result.x['Acetone']:.4f}")    # 0.5565 in the liquid
 print(f"{result.y['Acetone']:.4f}")    # 0.7442 in the vapor
 ```
 
-[notebooks/02_flash.ipynb](notebooks/02_flash.ipynb) checks this case against a
-published answer, and [examples/run_flash.py](examples/run_flash.py) runs it at
+That result assumes an ideal mixture. Acetone and ethanol are unlike molecules, so
+add an activity-coefficient model:
+
+```python
+from chemeng_toolkit.thermo import NRTL
+
+feed = {"Acetone": 0.6, "Ethanol": 0.4}
+model = NRTL(feed)
+
+print(flash_isothermal(feed, T=338.15, P=1.01325, activity=model).phase)  # vapor
+
+# 3 °C cooler, some of it condenses
+result = flash_isothermal(feed, T=335.15, P=1.01325, activity=model)
+print(f"{result.vapor_fraction:.2f}")      # 0.42
+print(f"{result.gamma['Ethanol']:.2f}")    # 1.18, where 1 is ideal
+```
+
+At 65 °C the ideal calculation leaves 77% of the feed liquid, but measured data
+shows that it is all vapor. Against 19 measured boiling points at 1 atm
+([Ku and Tu, 2005](https://trc.nist.gov/ThermoML/10.1016/j.fluid.2005.01.007.html)),
+the average error is 0.24 K with NRTL and 3.3 K with Raoult's law.
+
+NRTL parameters are built in for acetone with ethanol and for ethanol with benzene.
+For other mixtures, pass your own with
+`NRTL(feed, parameters={(name1, name2): (A12, A21, alpha)})`, in cal/mol.
+
+[notebooks/02_flash.ipynb](notebooks/02_flash.ipynb) checks the ideal case against a
+published answer and the NRTL case against measured data, and [examples/run_flash.py](examples/run_flash.py) runs it at
 three pressures.
 
 ## Worked example: a boiling diagram
@@ -130,8 +157,12 @@ separate the two.
 
 ## Limits
 
-- Raoult's law and the flash calculation assume an ideal mixture. That is a poor fit for mixtures such as
-  ethanol and water.
+- `get_raoults` assumes an ideal mixture, and so does the flash calculation unless you
+  give it an activity model.
+- The built-in NRTL parameters were fitted to data at 1 atm. Expect larger errors far
+  from those boiling temperatures.
+- The flash calculation models one liquid phase. It raises an error if
+  the activity model predicts that the liquid splits into two layers.
 - The flash calculation fixes temperature and pressure. It does not find the heat
   required.
 - The property data covers a limited temperature range for each compound. The

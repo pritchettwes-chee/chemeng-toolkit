@@ -4,6 +4,7 @@ Run from the repository root after installing the package:
     python examples/run_flash.py
 """
 from chemeng_toolkit.flash import flash_isothermal
+from chemeng_toolkit.thermo import NRTL
 
 FEED = {"Acetone": 0.6, "Ethanol": 0.4}
 T = 65 + 273.15  # K
@@ -26,3 +27,8 @@ if __name__ == "__main__":
     print("Feed:", ", ".join(f"{c} {v}" for c, v in FEED.items()))
     for pressure in (1.01325, 2.0, 0.5):  # two-phase, all liquid, all vapor
         report(flash_isothermal(FEED, T, pressure))
+
+    # Acetone and ethanol are not an ideal mixture, so repeat with NRTL
+    print("\nWith NRTL activity coefficients:")
+    for temperature in (T, 335.15):
+        report(flash_isothermal(FEED, temperature, 1.01325, activity=NRTL(FEED)))
