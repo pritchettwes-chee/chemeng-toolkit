@@ -1,43 +1,43 @@
-﻿Component,Tmin,Tmax,A,B,C,Tunit,Punit
-Ethanol,364.8,513.91,4.92531,1432.526,-61.819,K,bar
-Hexane,177,264.93,3.45604,1044.038,-53.893,K,bar
-Hexane,286.18,342.69,4.00266,1171.53,-48.784,K,bar
-Ethanol,292.77,366.63,5.24677,1598.673,-46.424,K,bar
-Ethanol,273,351.7,5.37229,1670.409,-40.191,K,bar
-Acetaldehyde,293.4,377.5,3.68639,822.894,-69.899,K,bar
-Acetaldehyde,272.9,307.6,5.1883,1637.083,22.317,K,bar
-Acetic Acid,290.26,391.01,4.68206,1642.54,-39.764,K,bar
-Acetic Anhydride,355.99,412.57,4.24655,1427.77,-75.113,K,bar
-Acetone,259.16,507.6,4.42448,1312.253,-32.445,K,bar
-Acetylene,214.64,308.33,4.66141,909.079,7.947,K,bar
-Acetylene,192.59,206.3,4.19598,699.53,-21.47,K,bar
-2-Propenoic Acid,164,239.6,3.18757,506.713,-80.713,K,bar
-2-Propenoic Acid,239.6,371.5,4.86886,1113.928,-10.409,K,bar
-Ammonium Nitrate,-70,80,7.47687,1118.72,245.15,K,bar
-Aniline,304,457,4.34541,1661.858,-74.048,K,bar
-Benzaldehyde,273.14,322.06,5.21496,2337.539,-5.103,K,bar
-Benzaldehyde,299.4,452,3.87652,1380.729,-94.98,K,bar
-Benzoic Acid,396,522.4,4.47834,1771.357,-127.357,K,bar
-Benzene,333.4,373.5,4.72583,1660.652,-1.461,K,bar
-Benzene,297.9,318,0.14591,39.165,-261.236,K,bar
-Benzene,421.56,554.8,4.60362,1701.073,20.806,K,bar
-Benzene,287.7,354.07,4.01814,1203.835,-53.226,K,bar
-Benzyl Alcohol,395.67,478.56,4.47713,1738.9,-89.559,K,bar
-Bromine,343,383,4.70827,1562.264,0.628,K,bar
-Bromine,224,331.4,2.94529,638.258,-115.144,K,bar
-"1,2-Butadiene",184,291.7,3.78159,941.601,-42.595,K,bar
-"1,3-Butadiene",197.7,271.7,3.99798,941.662,-32.753,K,bar
-Butane,135.42,212.89,4.70812,1200.475,-13.013,K,bar
-Butane,272.66,425,4.35576,1175.581,-2.071,K,bar
-Butane,195.11,272.81,3.85002,909.65,-36.146,K,bar
-Isobutane,261.31,408.12,4.3281,1132.108,0.9818,K,bar
-Isobutane,188.06,261.54,3.94417,912.141,-29.808,K,bar
-1-Butanol,295.8,391,4.54607,1351.555,-93.34,K,bar
-1-Butanol,391,479,4.39031,1254.502,-105.246,K,bar
-1-Butanol,419.34,562.98,4.42921,1305.001,-94.676,K,bar
-1-Butanol,362.36,398.84,4.50393,1313.878,-98.789,K,bar
-2-Butanol,422.11,535.9,4.19827,1094.254,-111.603,K,bar
-2-Butanol,343.54,380.3,4.32943,1158.672,-104.683,K,bar
-1-Butene,195.7,269.4,4.24696,1099.207,-8.256,K,bar
-Butanoic Acid,293,423,6.10954,2634.471,-3.471,K,bar
-Butanoic Acid,364.07,436.4,4.90904,1793.898,-70.564,K,bar
+Component,Tmin,Tmax,A,B,C,Tunit,Punit,Source
+Ethanol,364.8,513.91,4.92531,1432.526,-61.819,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4
+Hexane,177.7,264.93,3.45604,1044.038,-53.893,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C110543&Mask=4
+Hexane,286.18,342.69,4.00266,1171.53,-48.784,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C110543&Mask=4
+Hexane,250,358,4.00139,1170.875,-48.833,K,bar,Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)
+Ethanol,292.77,366.63,5.24677,1598.673,-46.424,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4
+Ethanol,273,351.7,5.37229,1670.409,-40.191,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4
+Acetaldehyde,293.4,377.5,3.68639,822.894,-69.899,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75070&Mask=4
+Acetaldehyde,272.9,307.6,5.1883,1637.083,22.317,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75070&Mask=4
+Acetic Acid,290.26,391.01,4.68206,1642.54,-39.764,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C64197&Mask=4
+Acetic Anhydride,335.99,412.57,4.24655,1427.77,-75.113,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4
+Acetone,259.16,507.6,4.42448,1312.253,-32.445,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C67641&Mask=4
+Acetylene,214.64,308.33,4.66141,909.079,7.947,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=4
+Acetylene,192.59,206.3,4.19598,699.53,-21.47,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862&Mask=4
+2-Propenoic Acid,300,415,5.48745,2184.538,-15.491,K,bar,Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)
+Aniline,304,457,4.34541,1661.858,-74.048,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C62533&Mask=4
+Benzaldehyde,273.14,322.06,5.21496,2337.539,-5.103,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C100527&Mask=4
+Benzaldehyde,299.4,452,3.87652,1380.729,-94.98,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C100527&Mask=4
+Benzoic Acid,369,522.4,4.47834,1771.357,-127.484,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C65850&Mask=4
+Benzene,333.4,373.5,4.72583,1660.652,-1.461,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4
+Benzene,297.9,318,0.14591,39.165,-261.236,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4
+Benzene,421.56,554.8,4.60362,1701.073,20.806,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4
+Benzene,287.7,354.07,4.01814,1203.835,-53.226,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Mask=4
+Benzyl Alcohol,395.67,478.56,4.47713,1738.9,-89.559,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C100516&Mask=4
+Bromine,343,383,4.70827,1562.264,0.628,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C7726956&Mask=4
+Bromine,224.5,331.4,2.94529,638.258,-115.144,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C7726956&Mask=4
+"1,2-Butadiene",209,290,4.315,1131.55,-21.2,K,bar,Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)
+"1,3-Butadiene",197.7,271.7,3.99798,941.662,-32.753,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106990&Mask=4
+Butane,135.42,212.89,4.70812,1200.475,-13.013,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4
+Butane,272.66,425,4.35576,1175.581,-2.071,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4
+Butane,195.11,272.81,3.85002,909.65,-36.146,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106978&Mask=4
+Isobutane,261.31,408.12,4.3281,1132.108,0.918,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4
+Isobutane,188.06,261.54,3.94417,912.141,-29.808,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C75285&Mask=4
+1-Butanol,295.8,391,4.54607,1351.555,-93.34,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4
+1-Butanol,391,479,4.39031,1254.502,-105.246,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4
+1-Butanol,419.34,562.98,4.42921,1305.001,-94.676,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4
+1-Butanol,362.36,398.84,4.50393,1313.878,-98.789,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C71363&Mask=4
+2-Butanol,422.11,535.9,4.19827,1094.254,-111.603,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C78922&Mask=4
+2-Butanol,345.54,380.3,4.32943,1158.672,-104.683,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C78922&Mask=4
+1-Butene,195.7,269.4,4.24696,1099.207,-8.256,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C106989&Mask=4
+1-Butene,194,288,3.9178,908.8,-34.615,K,bar,Landolt-Bornstein IV/20 via chemicals 1.5.2 (Landolt_antoine_V20.tsv)
+Butanoic Acid,293,423,6.10954,2634.471,-3.471,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C107926&Mask=4
+Butanoic Acid,364.07,436.4,4.90904,1793.898,-70.564,K,bar,https://webbook.nist.gov/cgi/cbook.cgi?ID=C107926&Mask=4
